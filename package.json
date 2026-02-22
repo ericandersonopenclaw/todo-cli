@@ -1,0 +1,12 @@
+{
+  "name": "todo-cli",
+  "version": "0.1.0",
+  "description": "Simple todo list CLI",
+  "bin": {
+    "todo": "./todo.js"
+  },
+  "main": "todo.js",
+  "keywords": ["todo", "cli", "tasks"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
